@@ -3,6 +3,10 @@ import java.util.Scanner;
 public class SingUpUsers {
     public static void singUpUsers(){
 
+        // Instanciando classes
+        Scanner read = new Scanner(System.in);
+        DataBase dataBase = new DataBase();
+
         // Declarando variáveis
         String nome;
         int idade;
@@ -10,9 +14,6 @@ public class SingUpUsers {
         String cpf;
         String senha;
         double dinheiro = 0;
-
-        // Instanciando classes
-        Scanner read = new Scanner(System.in);
 
         // Declarando variável de opção numérica
         int inputNum = 0;
@@ -58,14 +59,15 @@ public class SingUpUsers {
 
             dinheiro = 0;
 
-            // Instanciando a classe banco de dados e enviando como parâmetro todas as variáveis para o metodo construtor
-            DataBase db = new DataBase(nome,idade,dataNascimento,cpf,senha,dinheiro);
+            // Setando os valores dentro do banco de dados
+            dataBase.setNome(nome);
+            dataBase.setIdade(idade);
+            dataBase.setDataNascimento(dataNascimento);
+            dataBase.setCpf(cpf);
+            dataBase.setSenha(senha);
+            dataBase.setDinheiro(dinheiro);
 
-            // Adicionando os usuários no sistemas
-            DataBase.createUsers(db);
-
-            //Verificando se está sendo registrado os usuários
-            DataBase.readUsers();
+            dataBase.createUsers();
 
         } else if (inputNum == 2) {
 

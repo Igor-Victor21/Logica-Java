@@ -183,9 +183,9 @@ Em Java, podemos utilizar `if`, `else if` e `else`.
 
 Também podemos utilizar operadores lógicos para combinar condições:
 
-- `&&` — operador lógico **E**: retorna `true` quando as duas condições são verdadeiras.
-- `||` — operador lógico **OU**: retorna `true` quando pelo menos uma das condições é verdadeira.
-- `!` — operador lógico **NÃO**: inverte o valor lógico de uma condição.
+- `&&` - operador lógico **E**: retorna `true` quando as duas condições são verdadeiras.
+- `||` - operador lógico **OU**: retorna `true` quando pelo menos uma das condições é verdadeira.
+- `!` - operador lógico **NÃO**: inverte o valor lógico de uma condição.
 
 **Exemplo:**
 
